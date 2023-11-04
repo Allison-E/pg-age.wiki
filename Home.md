@@ -1,6 +1,6 @@
 # Welcome to the ApacheAGE wiki!
 
-This wiki will cover detailed explanations of how to use ApacheAGE.
+This wiki will cover detailed explanations of how to use the Apache AGE driver for .NET.
 
 ## Content
 
