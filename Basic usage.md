@@ -19,7 +19,7 @@ Before executing Cypher commands, you must open a connection to the database usi
 This method executes cypher commands for which no result is needed. This is suitable for terminal cypher clauses.
 
 ```csharp
-await ageClient.ExecuteCypherAsync("graph_name", "CREATE (:Person {name: 'Alex'})");
+await client.ExecuteCypherAsync("graph_name", "CREATE (:Person {name: 'Alex'})");
 ```
 
 To return data from a command or query, use [`ExecuteQueryAsync`](#executequeryasync).
