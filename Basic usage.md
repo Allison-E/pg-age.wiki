@@ -12,7 +12,7 @@ using var client = builder.Build();
 
 Before executing Cypher commands, you must open a connection to the database using `OpenConnectionAsync()`, and the connection can be closed using `CloseConnectionAsync()`. A single `AgeClient` instance can be used for the lifetime of your application; only make sure you close the connection when not in use to avoid leaks.
 
-## Commands
+## Cypher Queries and Commands
 `AgeClient` offers two methods for executing queries against the database: `ExecuteCypherAsync` and `ExecuteQueryAsync`.
 
 ### ExecuteCypherAsync
